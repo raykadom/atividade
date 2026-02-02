@@ -1,0 +1,11 @@
+.imagem {
+  max-width: 100%;
+  display: block;
+}
+
+
+@media (max-width: 600px) {
+  .imagem {
+    display: none;
+  }
+}

@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  width: 50%;
+  background-color: #e24ab4;
+  color: white;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .box {
+    width: 100%;
+  }
+}
